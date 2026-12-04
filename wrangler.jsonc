@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "elparadisogonzalo",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-04",
+  "observability": {
+    "enabled": true
+  },
+
+  // Add this to your wrangler.jsonc
+  "vpc_services": [
+    {
+      "binding": "elparadisogonzalo",
+      "service_id": "01a2420d-b8b8-7ae3-9e57-0df40b12f7b5",
+      "remote": true
+    }
+  ]
+}
